@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function Footer() { return <footer className="footer"><div className="wrap footer-inner"><div><Link className="brand" to="/">shop<span>sphere.</span></Link><p>Thoughtful finds for everyday living.</p></div><div className="footer-links"><a href="/#shop">Shop</a><a href="/#about">Our story</a><Link to="/cart">Shopping bag</Link></div><small>© {new Date().getFullYear()} ShopSphere. Demo storefront.</small></div></footer>; }
